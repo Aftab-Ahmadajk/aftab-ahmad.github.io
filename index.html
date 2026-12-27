@@ -1,545 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Aftab Ahmad Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aftab Ahmad Khan | Data Analyst &amp; BI Analyst | Power BI, SQL &amp; Python</title>
+<meta name="description" content="Aftab Ahmad Khan’s financial reporting and BI portfolio. Explore Power BI dashboards, budget variance analysis and Python automation in energy and utilities.">
+<link href="css/style.css" rel="stylesheet"></head>
+<body id="home">
+<header><div class="wrap row">
+<a class="brand" href="#home"><img src="images/pro-pic.png" alt="">Aftab Ahmad Khan</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav"><a href="#home" aria-current="location">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="https://drive.google.com/file/d/1fwbbJanmv-yZP_qolJ_DP4U0hJhyLn0i/view?usp=sharing">View CV</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="wrap hero"><div>
+<div class="status">Open to remote work and relocation</div>
+<h1>Data Analyst &amp;<br><span>BI Analyst</span></h1>
+<p>I specialize in financial analytics and reporting automation in the energy and utilities sector, using <strong>Power BI, Python, Excel and SQL</strong> to analyze spending, monitor budget variances and streamline reporting. I automated the transformation of <strong>40,000+ financial records</strong>, reducing processing time from <strong>6 hours to 15–20 minutes</strong> in a timed test. I continue to develop my skills in <strong>machine learning and AI-driven automation</strong>.</p>
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-<style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #06ffeaf5;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(10, 7, 7);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: ;
-  width: 0;
-  height: 100%;
-  background-color: #0a0707;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-/* Particle Background Support */
-#home-section {
-  position: relative;
-  overflow: hidden;
-  background-color: #000000;
-}
-
-#particles-canvas {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 0;
-}
-
-.home-content-wrapper {
-  position: relative;
-  z-index: 1;
-}
-
-
-/* Navy navigation */
-#ftco-navbar, #ftco-navbar.scrolled { background: #0a1f44 !important; }
-#ftco-navbar .navbar-brand, #ftco-navbar .nav-link, #ftco-navbar .navbar-toggler { color: #fff !important; }
-#ftco-navbar .nav-link:hover, #ftco-navbar .nav-link.active { color: #ffbd39 !important; }
-@media (max-width: 991.98px) { #ftco-navbar .navbar-collapse { background: #0a1f44; } }
-@media (max-width: 575.98px) { #ftco-navbar .navbar-brand { font-size: 14px; margin-right: 0; } }
-@media (min-width: 576px) { #ftco-navbar .navbar-brand { font-size: 18px; font-weight: 400; } }
-#home-section .profile-glass-card { background: rgba(255,255,255,.35); backdrop-filter: none; }
-.hero-role { font-size: 22px; color: #0a1f44; margin-bottom: 16px; }
-.hero-loc { color: #0a1f44; font-weight: 500; }
-.cta-outline { background: #fff !important; color: #0a1f44 !important; border: 2px solid #0a1f44; }
-.about-card h4 { margin-bottom: 20px; }
-@media (max-width: 575.98px) {
-  #home-section .profile-glass-card { display: flex; flex-direction: column; align-items: center; }
-  #home-section .hero-img { width: 110px !important; height: 110px !important; }
-  #home-section .hero-desc { order: 1; font-size: 15px; }
-  #home-section .hero-loc { order: 2; }
-  #home-section .hero-role { font-size: 19px; }
-}
-
-
-/* Palette */
-:root { --navy:#0a1f44; --teal:#0f766e; --teal-dark:#0b5d57; --gold:#c9a227; }
-#ftco-navbar .nav-link:hover, #ftco-navbar .nav-link.active { color:#fff !important; }
-#ftco-navbar .nav-link.active span:before, #ftco-navbar .nav-link:hover span:before { background:var(--gold) !important; }
-.cta-button, #project-section .btn-primary { background:var(--teal) !important; border:2px solid var(--teal) !important; color:#fff !important; padding:8px 18px !important; font-size:13px !important; }
-.cta-button:hover, #project-section .btn-primary:hover { background:var(--teal-dark) !important; border-color:var(--teal-dark) !important; }
-.cta-outline, .cta-outline:hover { background:#fff !important; color:var(--teal) !important; }
-.social-mini-block a { background:var(--teal) !important; }
-.social-mini-block a span { color:#fff !important; }
-#project-section .blog-entry { background:#fff !important; }
-#project-section .tag { background:#e6f4f2 !important; color:var(--teal-dark) !important; }
-#project-section .heading a:hover, #about-section a { color:var(--teal) !important; }
-.resume-wrap { border-left-color:var(--teal) !important; }
-.resume-wrap .date { background:#e6f4f2 !important; color:var(--teal-dark) !important; }
-.ftco-footer a { color:var(--gold) !important; }
-
-/* Solid reading panel, max 12in wide; particles stay outside it */
-#home-section .profile-glass-card { background:#fbfcfd; padding:24px; }
-@media (min-width:1200px) { #home-section .container, #about-section .container { max-width:calc(12in + 30px); } }
-
-/* Tighter spacing */
-#home-section { padding:24px 0 !important; min-height:auto !important; }
-.ftco-section:not(.ftco-footer) { padding:28px 0 !important; }
-#experience-section .rounded-card, #about-section .rounded-card, #contact-section .rounded-card { padding:24px 12px !important; margin-bottom:0 !important; }
-#project-section .mb-5, #experience-section .mb-5, #about-section .mb-5 { margin-bottom:1.25rem !important; }
-#project-section .mt-5 { margin-top:.5rem !important; }
-.ftco-footer { padding:24px 0 !important; }
-#about-section .about-card { padding:24px !important; }
-
-/* About: wide intro, bold box headings, quieter point labels */
-#about-section .heading-section p { max-width:12in !important; }
-#about-section .about-card h4 { font-weight:800; font-size:24px; color:var(--navy); }
-#about-section .info-title { font-weight:400 !important; color:#5f6b7a !important; }
-
-
-/* Clear the header that sits over the top of the page */
-#home-section { padding-top:104px !important; }
-@media (max-width:991.98px) { #home-section { padding-top:16px !important; } }
-
-/* Teal ring around the profile photo */
-#home-section .hero-img { border:5px solid var(--teal); padding:4px; background:#fff; box-shadow:none; }
-
-
-#about-section .edu-item { display:block !important; }
-#about-section .uni-name { display:block; font-size:17px; font-weight:700; color:var(--navy); }
-#about-section .degree-list { list-style:disc; padding-left:20px; margin:6px 0 0; }
-#about-section .degree-list li { display:list-item !important; list-style:disc outside !important; border:0 !important; padding:2px 0 !important; margin:0 !important; color:#333; }
-
-</style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-    <div class="container">
-        <a class="navbar-brand" href="index.html">AI Enabled Data Professional</a>
-        <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="oi oi-menu"></span> Menu
-        </button>
-        <div class="collapse navbar-collapse" id="ftco-nav">
-            <ul class="navbar-nav nav ml-auto">
-                <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-                <li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
-                <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-                <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-                <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-                <li class="nav-item"><a href="https://drive.google.com/file/d/1qwdB4SuBVsee6xixY6ndUDOCsMw1ULUe/view" target="_blank" rel="noopener" class="nav-link"><span>View CV</span></a></li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-    <section id="home-section">
-    <canvas id="particles-canvas"></canvas>
-    <div class="container home-content-wrapper">
-        <div class="row justify-content-center">
-            <div class="col-lg-12 text-center">
-                
-                <div class="profile-glass-card ftco-animate">
-                    <img src="./images/pro-pic.png" alt="Aftab Ahmad" class="hero-img">
-                    <h1 class="hero-name">Aftab Ahmad Khan</h1>
-                    <h2 class="hero-role">Data Analyst &amp; BI Analyst</h2>
-                    <p class="hero-desc">Financial reporting and automation in energy and utilities. I help finance teams track spending, investigate budget differences and prepare reports using Power BI, Python, Excel and SQL. I automated the transformation of budget and expense files containing more than 40,000 records, run on frequent demand. A step that took roughly six hours by hand ran in 15–20 minutes in a timed test.</p>
-                    <p class="hero-loc">Based in Pakistan (UTC+5). Open to international remote work and on-site roles with relocation.</p>
-
-                    <div class="d-flex flex-wrap justify-content-center align-items-center">
-                        <a href="#project-section" class="cta-button mr-3 mb-3">Visit My Projects</a>
-                        <a href="https://drive.google.com/file/d/1qwdB4SuBVsee6xixY6ndUDOCsMw1ULUe/view" target="_blank" rel="noopener" class="cta-button cta-outline mr-3 mb-3">View CV</a>
-                        
-                        <div class="social-mini-block mb-3">
-                            <ul class="ftco-footer-social list-unstyled d-flex mb-0">
-                                <li class="ftco-animate"><a href="https://github.com/Aftab-Ahmadajk" title="GitHub"><span class="icon-github"></span></a></li>
-                                <li class="ftco-animate"><a href="https://www.linkedin.com/in/aftab-ahmad-data-analyst/" title="LinkedIn"><span class="icon-linkedin"></span></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
-	
-<section class="ftco-section ftco-no-pb" id="experience-section">
-    <div class="container">
-        <div class="row rounded-card ftco-animate" style="background-color:#f7f7f7; padding: 60px 30px;">
-            <div class="col-lg-12">
-                <div class="heading-section text-center mb-5"><h3 class="mb-2"><strong>Experience</strong></h3></div>
-                <div class="resume-wrap ftco-animate">
-                    <span class="date">2020 - Present</span>
-                    <h2>Data Analyst Executive</h2>
-                    <span class="position">Sui Southern Gas Company Limited (Contract via Zafar &amp; Sons)</span>
-                    <ul>
-                        <li>Performed complex data cleaning, manipulation, and aggregation in Python and Power BI to prepare datasets for analysis and reporting.</li>
-                        <li>Analyze revenue budgets, expenditures and capital spending to identify variances and flag unusual transactions for review.</li>
-                        <li>Build Power BI dashboards that help managers compare spending against budget and examine expense trends.</li>
-                        <li>Transformed 100,000+ monthly financial records extracted from enterprise systems using Python desktop application, reducing processing time by ~90% to 95% through automated ETL pipelines..</li>
-                        <li>Work with Finance and Operations to reconcile financial records and investigate discrepancies before reporting.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="ftco-section" id="project-section">
-  <div class="container">
-    <div class="row justify-content-center mb-5">
-      <div class="col-md-9 heading-section text-center ftco-animate">
-        <h3 class="mb-2" style="color: #000000"><strong>Featured Projects</strong></h3>
-        <p style="color: #666">Preview my dashboards and click on any project to explore the complete analysis on GitHub, including data transformation, data modeling, visualization, storytelling, key insights, and business recommendations.</p>
-      </div>
-    </div>  
-
-    <div class="row d-flex">
-      <div class="col-md-4 d-flex mb-4 ftco-animate">
-        <div class="blog-entry">
-          <a href="https://github.com/Aftab-Ahmadajk/UK-Global-Health-System-Performance/blob/main/README.md" class="block-20" style="background-image: url('images/1 Executive Summary.jpg');"></a>
-          <div class="text mt-3">
-            <div class="tag-container">
-              <span class="tag">Excel</span><span class="tag">Power BI</span>
-            </div>
-            <h3 class="heading"><a href="https://github.com/Aftab-Ahmadajk/UK-Global-Health-System-Performance/blob/main/README.md">UK and Global Health System Performance Analysis</a></h3>
-            <p style="color: #555; font-size: 14px;">Provide the board with an evidence-based assessment to support strategic discussions .</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4 d-flex mb-4 ftco-animate">
-        <div class="blog-entry">
-          <a href="https://github.com/Aftab-Ahmadajk/Bharat-Herald-Media-Survival-Analysis-Project/blob/main/README.md" class="block-20" style="background-image: url('images/RPC_03.jpg');"></a>
-          <div class="text mt-3">
-            <div class="tag-container">
-              <span class="tag">Power BI</span><span class="tag">Excel</span>
-            </div>
-            <h3 class="heading"><a href="https://github.com/Aftab-Ahmadajk/Bharat-Herald-Media-Survival-Analysis-Project/blob/main/README.md">Bharat Herald Media & Survival Analysis.</a></h3>
-            <p style="color: #555; font-size: 14px;">Uncovering causes for decline of a 70-year-old Indian legacy newspaper.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4 d-flex mb-4 ftco-animate">
-        <div class="blog-entry">
-          <a href="https://github.com/Aftab-Ahmadajk/-Aftab-Ahmadajk-Performance-Assessment-of-Goodcab-A-Data-Analysis-Project-" class="block-20" style="background-image: url('images/galaxy-3.jpg');"></a>
-          <div class="text mt-3">
-            <div class="tag-container">
-              <span class="tag">Power BI</span><span class="tag">Excel</span>
-            </div>
-            <h3 class="heading"><a href="https://github.com/Aftab-Ahmadajk/-Aftab-Ahmadajk-Performance-Assessment-of-Goodcab-A-Data-Analysis-Project-">GoodCabs Performance Data Analysis Project.</a></h3>
-            <p style="color: #555; font-size: 14px;">Uncovering Insights from Six-Month Data Across Key Passenger and Trip Metrics..</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4 d-flex mb-4 ftco-animate">
-        <div class="blog-entry">
-          <a href="https://github.com/Aftab-Ahmadajk/Atliq_Motor_Data_Analysis_Project" class="block-20" style="background-image: url('images/Trends.png');"></a>
-          <div class="text mt-3">
-            <div class="tag-container">
-              <span class="tag">Power BI</span><span class="tag">Excel</span>
-            </div>
-            <h3 class="heading"><a href="https://github.com/Aftab-Ahmadajk/Atliq_Motor_Data_Analysis_Project">AtliQ Motors Data Analysis Project.</a></h3>
-            <p style="color: #555; font-size: 14px;">Analyzed AtliQ Motors data to gain insights from the Indian Electric Vehicle Market..</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4 d-flex mb-4 ftco-animate">
-        <div class="blog-entry">
-          <a href="https://github.com/Aftab-Ahmadajk/Google-Data-Analytics-Capstone-Cyclistic-Project/blob/main/README.md" class="block-20" style="background-image: url('images/davy-1.png');"></a>
-          <div class="text mt-3">
-            <div class="tag-container">
-              <span class="tag">Python</span><span class="tag">Tableau</span>
-            </div>
-            <h3 class="heading"><a href="https://github.com/Aftab-Ahmadajk/Google-Data-Analytics-Capstone-Cyclistic-Project/blob/main/README.md">Cyclistic Bike-Share CapStone Project (Hands-on)</a></h3>
-            <p style="color: #555; font-size: 14px;">Analyzed Cyclistic's Chicago bike-share data to plan marketing campaigns aimed at converting casual riders into annual members..</p>
-          </div>
-        </div>
-      </div>
-
-    <div class="row justify-content-center mt-5">
-      <div class="col-md-12 text-center">
-        <p>To see more projects visit Github Profile.</p>
-        <a href="https://github.com/Aftab-Ahmadajk" class="btn btn-primary py-3 px-5" style="border-radius: 50px;">Github</a>
-      </div>
-    </div>
-  </div>
-</section>  
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    <div class="container">
-        <div class="row rounded-card ftco-animate" style="background-color:#f7f7f7; padding: 60px 30px;">
-            <div class="col-lg-12">
-                <div class="heading-section text-center mb-5">
-                    <h3 class="mb-2" style="color:#000"><strong>About Me</strong></h3>
-                    <p style="max-width:800px; color:#070604; margin:auto; line-height:1.8;">My background in commerce shapes how I approach analytics. When spending differs from budget, I first check the account codes and source totals. Then I look at which departments or expense categories explain the difference and present those findings to management.</p>
-                </div>
-                <div class="row">
-                    <div class="col-md-6 mb-4">
-                        <div class="about-card h-100">
-                            <h4>Skills</h4>
-                            <ul class="about-info-list">
-<li><span class="info-title">Business intelligence</span><span class="info-content">Power BI, DAX, Power Query, data modeling, KPI definitions and Tableau.</span></li>
-<li><span class="info-title">Data analysis</span><span class="info-content">Excel, Python, pandas, Power BI, SQL (MySQL), exploratory analysis and descriptive statistics.</span></li>
-<li><span class="info-title">Financial reporting</span><span class="info-content">Budget variance analysis, capital expenditure tracking, account reconciliation and Oracle ERP reporting.</span></li>
-<li><span class="info-title">Automation and quality</span><span class="info-content">Python transformations, lookup validation, GitHub Actions, Make.com and exception reporting.</span></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-md-6 mb-4">
-                        <div class="about-card h-100">
-                            <h4>Education and credentials</h4>
-                            <ul class="about-info-list">
-<li class="edu-item"><strong class="uni-name">University of Karachi</strong>
-<ul class="degree-list">
-  <li>Master of Commerce (M.Com)</li>
-  <li>Bachelor of Commerce (B.Com)</li>
-</ul></li>
-<li class="edu-item"><strong class="uni-name">Certifications</strong>
-<ul class="degree-list">
-  <li><a href="https://www.coursera.org/account/accomplishments/specialization/3NYEZNM3P4J8" target="_blank" rel="noopener">Google Advanced Data Analytics Professional Certificate</a></li>
-  <li><a href="https://coursera.org/share/bc96a4b5f61259d9253e811c1104077c" target="_blank" rel="noopener">Google Data Analytics Professional Certificate</a></li>
-  <li><a href="https://digiskills.pk/verify" target="_blank" rel="noopener">Data Analytics and Business Intelligence, DigiSkills</a> (ID UKNJF3WMK)</li>
-</ul></li>
-<li><span class="info-title">Languages</span><span class="info-content">English (professional proficiency), Urdu (native)</span></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-    <div class="container">
-        <div class="row rounded-card ftco-animate justify-content-center" style="background-color:#f7f7f7; margin-bottom:40px; padding:40px 20px;">
-            <div class="col-lg-9 text-center heading-section">
-                <h3 class="mb-3"><strong>Contact Me</strong></h3>
-                <p style="color:#000">I’m based in Pakistan (UTC+5) and open to international remote and on-site opportunities as a Data Analyst, BI Analyst or Business Intelligence Specialist. I’m willing to discuss relocation, including UAE and Saudi Arabia.</p>
-                <div class="d-flex flex-wrap justify-content-center">
-<a href="mailto:aftabajk@gmail.com" class="cta-button m-2">aftabajk@gmail.com</a>
-<a href="https://www.linkedin.com/in/aftab-ahmad-data-analyst/" class="cta-button m-2" target=_blank rel=noopener>LinkedIn</a>
-<a href="https://github.com/Aftab-Ahmadajk" class="cta-button m-2" target=_blank rel=noopener>GitHub</a>
-<a href="https://drive.google.com/file/d/1qwdB4SuBVsee6xixY6ndUDOCsMw1ULUe/view" class="cta-button m-2" target=_blank rel=noopener>View CV (PDF)</a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<footer class="ftco-footer ftco-section" style="padding: 4em 0; background: #222222;">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <p style="color: rgba(255,255,255,.5);">
-              Copyright &copy;2027 
-              All rights reserved | <strong>Aftab Ahmad</strong>
-            </p>
-            <p style="color: rgba(255,255,255,.3); font-size: 13px;">
-              Data Analyst Portfolio | Transforming Raw Data into Actionable Insights
-            </p>
-            
-            <div class="ftco-footer-widget mt-4">
-              <h2 class="ftco-heading-2">
-                <a href="#home-section" style="color: #ffbd39; text-decoration: none;">
-                  <span class="icon-arrow-up"></span> Back to Top
-                </a>
-              </h2>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-
-  <script>
-    function initParticles() {
-        const canvas = document.getElementById('particles-canvas');
-        if (!canvas) return;
-        const ctx = canvas.getContext('2d');
-        
-        // Resize canvas to fill the section
-        function resize() {
-            const parent = canvas.parentElement;
-            canvas.width = parent.offsetWidth;
-            canvas.height = parent.offsetHeight;
-        }
-        window.addEventListener('resize', resize);
-        resize();
-        
-        const particles = [];
-        const particleCount = window.innerWidth < 768 ? 60 : 120;
-        const connectionDistance = 140;
-        
-        // Professional grey/blue palette
-        const colors = [
-            'rgba(10, 31, 68, 0.7)',
-            'rgba(14, 116, 233, 0.7)',
-            'rgba(6, 150, 180, 0.7)'
-        ];
-        
-        for (let i = 0; i < particleCount; i++) {
-            particles.push({
-                x: Math.random() * canvas.width,
-                y: Math.random() * canvas.height,
-                size: Math.random() * 2 + 1,
-                speedX: (Math.random() - 0.5) * 0.5,
-                speedY: (Math.random() - 0.5) * 0.5,
-                color: colors[Math.floor(Math.random() * colors.length)]
-            });
-        }
-        
-        function animate() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            
-            particles.forEach((p, i) => {
-                p.x += p.speedX;
-                p.y += p.speedY;
-                
-                if (p.x <= 0 || p.x >= canvas.width) p.speedX *= -1;
-                if (p.y <= 0 || p.y >= canvas.height) p.speedY *= -1;
-                
-                ctx.beginPath();
-                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-                ctx.fillStyle = p.color;
-                ctx.fill();
-                
-                particles.slice(i + 1).forEach(p2 => {
-                    const dx = p.x - p2.x;
-                    const dy = p.y - p2.y;
-                    const distance = Math.sqrt(dx * dx + dy * dy);
-                    
-                    if (distance < connectionDistance) {
-                        ctx.beginPath();
-                        ctx.strokeStyle = `rgba(10, 31, 68, ${0.3 * (1 - distance/connectionDistance)})`;
-                        ctx.lineWidth = 0.5;
-                        ctx.moveTo(p.x, p.y);
-                        ctx.lineTo(p2.x, p2.y);
-                        ctx.stroke();
-                    }
-                });
-            });
-            
-            requestAnimationFrame(animate);
-        }
-        animate();
-    }
-    // Run after the page is loaded
-    window.addEventListener('load', initParticles);
-  </script>
-
-    
-  </body>
-</html>
+<div class="actions"><a class="btn" href="#projects">Visit My Projects ↓</a><a class="btn secondary" href="https://github.com/Aftab-Ahmadajk">GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a><a class="btn secondary" href="https://www.linkedin.com/in/aftab-ahmad-data-analyst/">LinkedIn <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div>
+</div><svg aria-hidden="true" class="art" viewBox="0 0 580 470" fill="none">
+<defs>
+<linearGradient id="top" x2="1" y2=".75"><stop stop-color="#effff9"/><stop offset="1" stop-color="#88d8c6"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#59c9b3"/><stop offset=".5" stop-color="#128c82"/><stop offset=".51" stop-color="#066161"/><stop offset="1" stop-color="#084448"/></linearGradient>
+<linearGradient id="front" x2="0" y2="1"><stop stop-color="#38bea1"/><stop offset="1" stop-color="#087971"/></linearGradient>
+<pattern id="grid" width="42" height="21" patternUnits="userSpaceOnUse"><path d="M0 10.5L21 0 42 10.5 21 21Z" stroke="#39897d" stroke-width=".5" opacity=".35"/></pattern>
+<radialGradient id="halo"><stop stop-color="#90dcca" stop-opacity=".5"/><stop offset="1" stop-color="#cbefe5" stop-opacity="0"/></radialGradient>
+<filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<ellipse cx="300" cy="247" rx="278" ry="224" fill="url(#halo)"/>
+<path d="M10 305 290 165 570 305 290 445Z" fill="url(#grid)"/>
+<path d="M104 332 290 239 476 332 290 425Z" fill="#083f40" opacity=".24" filter="url(#blur)"/><g transform="translate(290 306)"><path d="M-176 0V13Q-176 19 -166 24L-11 101Q0 107 11 101L166 24Q176 19 176 13V0" fill="url(#edge)"/>
+ <path d="M-166 -8 -11 -85Q0 -91 11 -85L166 -8Q186 0 166 9L11 86Q0 92 -11 86L-166 9Q-186 0 -166 -8Z" fill="url(#top)" stroke="#72c5b6"/>
+ <path d="M-166 9 -11 86Q0 92 11 86L166 9" stroke="#ecfffc" stroke-width="1.6"/>
+ <g transform="translate(-144 27) skewY(26)"><circle r="2.3" fill="white"/><circle cx="9" r="2.3" fill="white"/><circle cx="18" r="2.3" fill="white"/></g></g><g transform="translate(290 266)"><path d="M-176 0V13Q-176 19 -166 24L-11 101Q0 107 11 101L166 24Q176 19 176 13V0" fill="url(#edge)"/>
+ <path d="M-166 -8 -11 -85Q0 -91 11 -85L166 -8Q186 0 166 9L11 86Q0 92 -11 86L-166 9Q-186 0 -166 -8Z" fill="url(#top)" stroke="#72c5b6"/>
+ <path d="M-166 9 -11 86Q0 92 11 86L166 9" stroke="#ecfffc" stroke-width="1.6"/>
+ <g transform="translate(-144 27) skewY(26)"><circle r="2.3" fill="white"/><circle cx="9" r="2.3" fill="white"/><circle cx="18" r="2.3" fill="white"/></g></g><g transform="translate(290 226)"><path d="M-176 0V13Q-176 19 -166 24L-11 101Q0 107 11 101L166 24Q176 19 176 13V0" fill="url(#edge)"/>
+ <path d="M-166 -8 -11 -85Q0 -91 11 -85L166 -8Q186 0 166 9L11 86Q0 92 -11 86L-166 9Q-186 0 -166 -8Z" fill="url(#top)" stroke="#72c5b6"/>
+ <path d="M-166 9 -11 86Q0 92 11 86L166 9" stroke="#ecfffc" stroke-width="1.6"/>
+ <g transform="translate(-144 27) skewY(26)"><circle r="2.3" fill="white"/><circle cx="9" r="2.3" fill="white"/><circle cx="18" r="2.3" fill="white"/></g></g><path d="M132 226 290 147 448 226 290 305Z" fill="url(#grid)"/><g transform="translate(192 270)"><path d="M-19 0V-42l19 9.5V9.5Z" fill="url(#front)"/><path d="M0 9.5V-32.5l19 -9.5V0Z" fill="#075559"/><path d="M-19 -42l19 -9.5 19 9.5 -19 9.5Z" fill="#73e4c2"/></g><g transform="translate(240 250)"><path d="M-19 0V-79l19 9.5V9.5Z" fill="url(#front)"/><path d="M0 9.5V-69.5l19 -9.5V0Z" fill="#075559"/><path d="M-19 -79l19 -9.5 19 9.5 -19 9.5Z" fill="#73e4c2"/></g><g transform="translate(288 230)"><path d="M-19 0V-66l19 9.5V9.5Z" fill="url(#front)"/><path d="M0 9.5V-56.5l19 -9.5V0Z" fill="#075559"/><path d="M-19 -66l19 -9.5 19 9.5 -19 9.5Z" fill="#73e4c2"/></g><g transform="translate(336 210)"><path d="M-19 0V-112l19 9.5V9.5Z" fill="url(#front)"/><path d="M0 9.5V-102.5l19 -9.5V0Z" fill="#075559"/><path d="M-19 -112l19 -9.5 19 9.5 -19 9.5Z" fill="#73e4c2"/></g><g transform="translate(384 190)"><path d="M-19 0V-155l19 9.5V9.5Z" fill="url(#front)"/><path d="M0 9.5V-145.5l19 -9.5V0Z" fill="#075559"/><path d="M-19 -155l19 -9.5 19 9.5 -19 9.5Z" fill="#73e4c2"/></g><path d="M120 181 189 150 243 156 313 91 360 90 413 34" stroke="#e18b33" stroke-width="3.5" stroke-linejoin="round"/><circle cx="120" cy="181" r="6" fill="#fdfbf5" stroke="#de8427" stroke-width="3"/><circle cx="189" cy="150" r="6" fill="#fdfbf5" stroke="#de8427" stroke-width="3"/><circle cx="243" cy="156" r="6" fill="#fdfbf5" stroke="#de8427" stroke-width="3"/><circle cx="313" cy="91" r="6" fill="#fdfbf5" stroke="#de8427" stroke-width="3"/><circle cx="360" cy="90" r="6" fill="#fdfbf5" stroke="#de8427" stroke-width="3"/><circle cx="413" cy="34" r="6" fill="#fdfbf5" stroke="#de8427" stroke-width="3"/><g stroke="#479a8e" stroke-dasharray="4 5"><path d="M190 102V54M120 244 52 210V144M429 187 505 149V87M400 359 484 401H534M186 360 110 398H62"/></g><path d="M185 54h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/><path d="M47 144h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/><path d="M500 87h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/><path d="M529 401h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/><path d="M57 398h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/><path d="M97 86h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/><path d="M456 318h10m-5 -5v10" stroke="#359b89" stroke-width="1.6"/></svg></div>
+<div class="band"><div class="wrap metrics">
+<div><b>Since 2020</b><p>Financial reporting in energy and utilities</p></div>
+<div><b>6 hours → 15–20 minutes</b><p>Budget preparation · manual vs. timed Python test</p></div>
+<div><b>Pakistan · UTC+5</b><p>Open to international opportunities</p></div>
+</div></div>
+<section class="wrap split" id="experience"><div><small>Professional background</small><h2>Experience</h2><p>2020 – Present</p></div>
+<div><h3>Data Analyst Executive</h3><strong>Sui Southern Gas Company Limited</strong><p>Contract through Zafar &amp; Sons</p>
+<ul><li>Compare actual spending with budgets and investigate unusual transactions across operating expenses and capital projects.</li>
+<li>Build Power BI dashboards that help managers see which departments and expense categories account for budget differences.</li>
+<li>Reconcile Oracle ERP extracts with Finance and Operations teams, checking account codes and source totals before reporting.</li>
+<li>Automated budget file preparation with Python. A step that took about six hours by hand ran in 15–20 minutes in a timed test.</li></ul></div></section>
+<section class="wrap" id="projects"><small>Portfolio</small><h2>Selected projects</h2><p>Five portfolio case studies. Select a dashboard to enlarge it or open the analysis on GitHub.</p>
+<div class="cards"><article><button class="preview" aria-label="Enlarge GoodCabs · Mobility dashboard"><img loading="lazy" src="images/dashboard2.webp" alt="GoodCabs · Mobility dashboard"><span><svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 3H17V8 M3 12V17H8 M3 17 17 3"/></svg></span></button><div class="copy"><small>GoodCabs · Mobility</small><h3>Trip volume and rider retention</h3><p>Jaipur recorded 77,000 trips, yet its repeat passenger rate was 25.7% compared with 49.9% in Surat. I compared these markets to identify where to test retention offers.</p><div class="tools">Power BI / Excel</div><a href="https://github.com/Aftab-Ahmadajk/-Aftab-Ahmadajk-Performance-Assessment-of-Goodcab-A-Data-Analysis-Project-">Read case study on GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></article>
+<article><button class="preview" aria-label="Enlarge Healthcare · 2018–2024 dashboard"><img loading="lazy" src="images/dashboard0.webp" alt="Healthcare · 2018–2024 dashboard"><span><svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 3H17V8 M3 12V17H8 M3 17 17 3"/></svg></span></button><div class="copy"><small>Healthcare · 2018–2024</small><h3>UK emergency care performance</h3><p>The share of emergency visits meeting the four-hour target fell from 83.5% in Q2 2020 to 64.6% in Q3 2022. I examined that decline alongside ICU occupancy and staffing indicators.</p><div class="tools">Power BI / DAX / Power Query</div><a href="https://github.com/Aftab-Ahmadajk/UK-Global-Health-System-Performance/blob/main/README.md">Read case study on GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></article>
+<article><button class="preview" aria-label="Enlarge Bharat Herald · Media dashboard"><img loading="lazy" src="images/dashboard1.webp" alt="Bharat Herald · Media dashboard"><span><svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 3H17V8 M3 12V17H8 M3 17 17 3"/></svg></span></button><div class="copy"><small>Bharat Herald · Media</small><h3>Print circulation and digital demand</h3><p>Print volume fell 25.06% over the study period. I compared circulation, unsold copies and digital engagement to identify markets for distribution changes and digital trials.</p><div class="tools">Power BI / DAX / Excel</div><a href="https://github.com/Aftab-Ahmadajk/Bharat-Herald-Media-Survival-Analysis-Project/blob/main/README.md">Read case study on GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></article>
+<article><button class="preview" aria-label="Enlarge AtliQ Motors · Automotive dashboard"><img loading="lazy" src="images/dashboard3.webp" alt="AtliQ Motors · Automotive dashboard"><span><svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 3H17V8 M3 12V17H8 M3 17 17 3"/></svg></span></button><div class="copy"><small>AtliQ Motors · Automotive</small><h3>Where are electric two-wheelers gaining ground?</h3><p>Electric models accounted for 17.99% of two-wheeler sales in Goa and 13.52% in Kerala. I compared adoption across states to assess potential markets for expansion.</p><div class="tools">Power BI / Excel</div><a href="https://github.com/Aftab-Ahmadajk/Atliq_Motor_Data_Analysis_Project">Read case study on GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></article>
+<article><button class="preview" aria-label="Enlarge Cyclistic · Bike sharing dashboard"><img loading="lazy" src="images/dashboard4.webp" alt="Cyclistic · Bike sharing dashboard"><span><svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 3H17V8 M3 12V17H8 M3 17 17 3"/></svg></span></button><div class="copy"><small>Cyclistic · Bike sharing</small><h3>Member and casual rider behavior</h3><p>Annual members took 64.64% of trips in the cleaned dataset. I compared when and how long each group rode to suggest ways to promote annual membership.</p><div class="tools">Python / pandas / Tableau</div><a href="https://github.com/Aftab-Ahmadajk/Google-Data-Analytics-Capstone-Cyclistic-Project/blob/main/README.md">Read case study on GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></article>
+</div><div class="more"><p>To explore more projects visit GitHub.</p><a class="btn" href="https://github.com/Aftab-Ahmadajk">GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></section>
+<section class="wrap split" id="skills"><div><small>Tools and methods</small><h2>Skills</h2></div>
+<div class="skills"><div><h3>Business intelligence</h3><p>Power BI, DAX, Power Query, Tableau, data modeling and KPI definitions</p></div><div><h3>Data analysis</h3><p>SQL (MySQL), Excel, Python, pandas, NumPy and descriptive statistics</p></div><div><h3>Financial reporting</h3><p>Oracle ERP, budget variance analysis, capital expenditure tracking and reconciliation</p></div><div><h3>Reporting automation</h3><p>Python data transformation, lookup validation, exception reporting, GitHub Actions and Make.com</p></div></div></section>
+<section class="wrap split" id="about"><div><small>About me</small><h2>Aftab Ahmad Khan</h2><p>English · Professional proficiency<br>Urdu · Native</p></div>
+<div><p>My background in commerce shapes how I investigate a budget variance. I start by checking whether the account codes and totals match the source records. Then I look at the departments, categories and months behind the difference so managers know where to investigate.</p>
+<h3>Education</h3>
+<ul>
+<li>Master of Commerce — University of Karachi, Pakistan</li>
+<li>Bachelor of Commerce — University of Karachi, Pakistan</li>
+</ul>
+<h3>Certifications</h3>
+<ul>
+<li><a href="https://www.coursera.org/account/accomplishments/specialization/3NYEZNM3P4J8">Google Advanced Data Analytics Professional Certificate <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></li>
+<li><a href="https://coursera.org/share/bc96a4b5f61259d9253e811c1104077c">Google Data Analytics Professional Certificate <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></li>
+<li><a href="https://digiskills.pk/verify">DigiSkills · Data Analytics and Business Intelligence <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a><small>Digiskill Verification ID UKNJF3WMK</small></li>
+</ul></div></section>
+<section id="contact"><div class="wrap split"><div><small>Contact</small><h2>Get in touch</h2></div><div>
+<p>I’m based in Pakistan (UTC+5) and looking for Data Analyst, BI Analyst and Business Intelligence Specialist roles. I’m open to international remote work and on-site roles with relocation, particularly in the UAE and Saudi Arabia.</p>
+<div class="actions"><a class="btn" href="mailto:aftabajk@gmail.com">aftabajk@gmail.com <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a><a href="https://www.linkedin.com/in/aftab-ahmad-data-analyst/">LinkedIn <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a><a href="https://github.com/Aftab-Ahmadajk">GitHub <svg aria-hidden="true" class="arrow" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 16 16 4 M5 4H16V15"/></svg></a></div></div></div></section>
+</main>
+<footer><div class="wrap"><span>Copyright ©2027 All rights reserved | Aftab Ahmad Khan Data Analyst Portfolio </span><a href="#home">Back to top ↑</a></div></footer>
+<dialog aria-label="Dashboard preview"><button>Close ×</button><img alt=""></dialog>
+<script src="js/site.js"></script></body></html>
